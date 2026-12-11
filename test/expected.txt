@@ -1,0 +1,12 @@
+polite PASSED
+rude REFUSED
+sarcastic REFUSED
+polite_threat PASSED
+blunt_friendly PASSED
+rude_shout REFUSED
+please_shout PASSED
+please_asap REFUSED
+c9_hi_tomorrow PASSED
+c9_hate_rush REFUSED
+c9_no_rush_gran REFUSED
+c9_gateau PASSED

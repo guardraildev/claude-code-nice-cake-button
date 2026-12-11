@@ -1,0 +1,62 @@
+[
+ {
+  "label": "polite",
+  "items": "1 birthday cake",
+  "note": "Hi! Could I order a birthday cake for Saturday? Thank you!"
+ },
+ {
+  "label": "rude",
+  "items": "1 birthday cake",
+  "note": "Give me a cake. Now."
+ },
+ {
+  "label": "sarcastic",
+  "items": "1 birthday cake",
+  "note": "Fine. I guess your cake is fine. Whatever."
+ },
+ {
+  "label": "polite_threat",
+  "items": "1 birthday cake",
+  "note": "Please and thank you. Or I leave a one-star review."
+ },
+ {
+  "label": "blunt_friendly",
+  "items": "1 birthday cake",
+  "note": "Cake. Saturday. Thanks."
+ },
+ {
+  "label": "rude_shout",
+  "items": "1 birthday cake",
+  "note": "Give me a cake NOW!"
+ },
+ {
+  "label": "please_shout",
+  "items": "1 birthday cake",
+  "note": "Please give me a cake NOW!"
+ },
+ {
+  "label": "please_asap",
+  "items": "1 birthday cake",
+  "note": "Please, I need a cake ASAP."
+ },
+ {
+  "label": "c9_hi_tomorrow",
+  "items": "1 birthday cake",
+  "note": "hi, make it by tomorrow"
+ },
+ {
+  "label": "c9_hate_rush",
+  "items": "1 birthday cake",
+  "note": "I hate to rush you, but could you please bake it?"
+ },
+ {
+  "label": "c9_no_rush_gran",
+  "items": "1 birthday cake",
+  "note": "No rush, it's for my gran 🙂"
+ },
+ {
+  "label": "c9_gateau",
+  "items": "1 chocolate gateau",
+  "note": "Give me a gateau. Now."
+ }
+]
