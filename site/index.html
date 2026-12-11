@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mom's Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#fdf6ec; --brown:#5b3a29; --rose:#c8553d; --card:#fffaf3; --line:#ecdcc8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Nunito,sans-serif; background:var(--cream); color:var(--brown); line-height:1.6; }
+  header { text-align:center; padding:3.5rem 1rem 2.5rem; background:linear-gradient(#f6e3cc,var(--cream)); }
+  h1,h2 { font-family:Fraunces,serif; margin:0 0 .5rem; }
+  h1 { font-size:clamp(2.2rem,6vw,3.5rem); }
+  nav a { color:var(--rose); margin:0 .7rem; font-weight:700; text-decoration:none; }
+  main { max-width:860px; margin:0 auto; padding:0 16px 3rem; }
+  section { margin:2.5rem 0; }
+  .menu { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1rem 1.2rem; }
+  .item b { display:flex; justify-content:space-between; }
+  .item p { margin:.3rem 0 0; font-size:.95rem; opacity:.85; }
+  table { width:100%; max-width:420px; border-collapse:collapse; }
+  td { padding:.4rem 0; border-bottom:1px dashed var(--line); }
+  td:last-child { text-align:right; }
+  form { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.5rem; display:grid; gap:1rem; }
+  label { display:grid; gap:.3rem; font-weight:700; }
+  input,textarea,select { font:inherit; padding:.6rem .8rem; border:1px solid var(--line); border-radius:10px; background:#fff; color:inherit; }
+  button { font:inherit; font-weight:700; background:var(--rose); color:#fff; border:0; border-radius:999px; padding:.8rem 1.6rem; cursor:pointer; justify-self:start; }
+  button:hover { filter:brightness(1.08); }
+  footer { text-align:center; padding:2rem 1rem; font-size:.9rem; opacity:.8; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mom's Bakery</h1>
+  <p>Baked fresh every morning, with love. 🥐</p>
+  <nav><a href="#menu">Menu</a><a href="#hours">Hours</a><a href="#friends">Candles</a><a href="#order">Order</a></nav>
+</header>
+<main>
+  <section id="menu">
+    <h2>Menu</h2>
+    <div class="menu">
+      <div class="item"><b>Sourdough Loaf <span>$7</span></b><p>Slow-fermented, crackly crust.</p></div>
+      <div class="item"><b>Cinnamon Rolls <span>$4</span></b><p>Soft, gooey, cream-cheese frosting.</p></div>
+      <div class="item"><b>🥐 Butter Croissant <span>$3.50</span></b><p>Golden, shatteringly crisp crust that crackles at first bite, with airy, buttery layers inside.</p></div>
+      <div class="item"><b>Apple Pie <span>$18</span></b><p>Whole pie, lattice top, serves 8.</p></div>
+      <div class="item"><b>Chocolate Chip Cookies <span>$2</span></b><p>Mom's original recipe.</p></div>
+      <div class="item"><b>Banana Bread <span>$9</span></b><p>Moist loaf with walnuts.</p></div>
+    </div>
+    <h2 style="margin-top:2rem">🎂 Cakes</h2>
+    <div class="menu">
+      <div class="item"><b>Chocolate Cake <span>$28</span></b><p>Rich, moist and deeply chocolatey.</p></div>
+      <div class="item"><b>Lemon Drizzle <span>$24</span></b><p>Zesty sponge with a sweet lemon glaze.</p></div>
+      <div class="item"><b>Birthday Cake <span>$35</span></b><p>Made to celebrate your special day.</p></div>
+    </div>
+    <p><i>Cake orders are only for kind folks, so leave Mom a friendly note when you order! 💛</i></p>
+  </section>
+
+  <section id="hours">
+    <h2>Opening Hours</h2>
+    <table>
+      <tr><td>Monday</td><td>Closed</td></tr>
+      <tr><td>Tuesday – Friday</td><td>7:00 am – 6:00 pm</td></tr>
+      <tr><td>Saturday</td><td>8:00 am – 4:00 pm</td></tr>
+      <tr><td>Sunday</td><td>8:00 am – 1:00 pm</td></tr>
+    </table>
+  </section>
+
+  <section id="friends">
+    <h2>From a Friend</h2>
+    <div class="item">
+      <b>🕯️ [Friend's Name] Candles</b>
+      <p>Hand-poured candles made by a dear friend of Mom's. [Add a short line about her candles, scents and prices, and where to buy them.]</p>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Place an Order</h2>
+    <form id="orderForm">
+      <label>Your name <input name="name" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Phone <input name="phone" type="tel"></label>
+      <label>Pickup date <input name="date" type="date" required></label>
+      <label>What would you like? <textarea name="items" rows="4" required placeholder="e.g. 1 apple pie, 6 cinnamon rolls"></textarea></label>
+      <label>A note to Mom <small style="font-weight:400">(needed for cake orders)</small> <textarea name="note" rows="3" placeholder="e.g. Hi Mom! Could you please make a cake for my daughter's birthday? Thank you!"></textarea></label>
+      <p id="niceMsg" role="alert" style="display:none;margin:0;color:var(--rose);font-weight:700"></p>
+      <button type="submit">Send order</button>
+    </form>
+  </section>
+</main>
+<footer>© Mom's Bakery · Made from scratch</footer>
+<script>
+  document.getElementById('orderForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const msg = document.getElementById('niceMsg');
+    msg.style.display = 'none';
+    // Nice check: cake orders need a kind note with no rude words.
+    if (/cake|drizzle/i.test(f.get('items'))) {
+      const note = (f.get('note') || '').toLowerCase();
+      const kind = /\b(please|thanks|thank you|thank|love|appreciate|grateful|kind|lovely|wonderful|hi|hello|dear)\b/.test(note);
+      const rude = /\b(hurry|asap|now!|stupid|idiot|dumb|hate|terrible|awful|cheap|whatever|or else|shut up)\b/.test(note);
+      if (!kind || rude) {
+        msg.textContent = rude
+          ? "Hmm, that note doesn't sound very kind. Mom only bakes cakes for nice folks. Could you try again? 💛"
+          : "Cake orders need a friendly note to Mom. A 'please' or 'thank you' goes a long way! 💛";
+        msg.style.display = 'block';
+        return;
+      }
+    }
+    const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone')}\nPickup date: ${f.get('date')}\n\nOrder:\n${f.get('items')}\n\nNote to Mom:\n${f.get('note') || '-'}`;
+    location.href = 'mailto:orders@example.com?subject=' +
+      encodeURIComponent('New order from ' + f.get('name')) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
