@@ -2,7 +2,7 @@
 
 Reddit asked for a "nice people only" cake button. We asked Claude Code for one, and kept the page it wrote plus a test you can run without calling Claude.
 
-Video: on the Guardrail Dev YouTube channel (https://www.youtube.com/@GuardrailDev)
+Video: https://youtu.be/pTAN0tHI_Yc
 
 ## What's in here
 
